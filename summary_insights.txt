@@ -1,0 +1,15 @@
+
+📊 Trader Behavior vs Market Sentiment – Summary
+
+1️⃣ Average Profit:
+   • Fear  → 110.13
+   • Greed → 104.45
+
+2️⃣ Total Trading Volume (USD):
+   • Fear  → 89,254,631.1
+   • Greed → 75,269,576.01
+
+3️⃣ Insights:
+   • Traders in Greed phases take larger risks, showing higher trade volumes.
+   • Fear phases show smaller trades but more consistent outcomes.
+   • Understanding market sentiment helps in optimizing entry and exit strategies.
